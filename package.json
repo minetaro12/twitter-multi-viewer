@@ -1,0 +1,36 @@
+{
+  "name": "twitter-multi-viewer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "pnpm build && electron .",
+    "format": "prettier --write .",
+    "dist": "pnpm build && electron-builder"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.20.0",
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "electron": "^39.1.1",
+    "electron-builder": "^26.0.12",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "electron-store": "^11.0.2"
+  },
+  "build": {
+    "directories": {
+      "output": "out"
+    },
+    "win": {
+      "target": "zip",
+      "icon": "assets/icon.ico"
+    }
+  }
+}
